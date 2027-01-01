@@ -42,11 +42,6 @@ namespace AkiraIEoRMusic
         [DefaultValue(true)]
         public bool Boss1;
 
-        /*
-        [DefaultValue(true)]
-        public bool VanillaCalamityWoF;
-        */
-
         [DefaultValue(true)]
         public bool MechBosses;
 
