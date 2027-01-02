@@ -119,13 +119,13 @@ namespace AkiraIEoRMusic
                     if (cfg.CrimsonSurface)
                         i = GetMusic("RottenForest");
                     break;
-                /*
+                
                 // Rain
                 case 19:
                     if (cfg.Rain)
-                        i = GetMusic("");
+                        i = GetMusic("CityofTears");
                     break;
-
+                /*
                 // Underground Snow
                 case 20:
                     if (cfg.UndergroundTundra)

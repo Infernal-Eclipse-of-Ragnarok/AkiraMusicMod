@@ -38,6 +38,10 @@ namespace AkiraIEoRMusic
         [DefaultValue(true)]
         public bool TownNight;
 
+        [Header("Events")]
+        [DefaultValue(true)]
+        public bool Rain;
+
         [Header("Bosses")]
         [DefaultValue(true)]
         public bool Boss1;
@@ -64,6 +68,10 @@ namespace AkiraIEoRMusic
 
         [DefaultValue(true)]
         public bool MoonLord;
+
+        [DefaultValue(true)]
+        [BackgroundColor(0, 128, 128)]
+        public bool Mutant;
 
         [Header("Interludes")]
         [DefaultValue(true)]

@@ -24,6 +24,7 @@ namespace AkiraIEoRMusic
                 musicDisplay.Call("AddMusic", (short)MusicLoader.GetMusicSlot("AkiraIEoRMusic/Music/SPAWN"), "Dark Fountain (Titan Spawn)", "by fluffyhairs & Toby Fox", "");
                 musicDisplay.Call("AddMusic", (short)MusicLoader.GetMusicSlot("AkiraIEoRMusic/Music/GUARDIAN"), "GUARDIAN", "by RGredsky & Toby Fox", "");
 
+                musicDisplay.Call("AddMusic", (short)MusicLoader.GetMusicSlot("AkiraIEoRMusic/Music/IrondustRePrologue"), "Irondust rePrologue", "by Sakuzyo", "");
                 musicDisplay.Call("AddMusic", (short)MusicLoader.GetMusicSlot("AkiraIEoRMusic/Music/Axion"), "Axion", "by Sakuzyo", "Selentia");
                 musicDisplay.Call("AddMusic", (short)MusicLoader.GetMusicSlot("AkiraIEoRMusic/Music/EndofStory"), "End of Story", "by Sakuzyo", "Selentia");
 
@@ -45,6 +46,8 @@ namespace AkiraIEoRMusic
                 musicDisplay.Call("AddMusic", (short)MusicLoader.GetMusicSlot("AkiraIEoRMusic/Music/WarWithoutReasonB1"), "War Without Reason (Type B-1)", "by Heaven Pierce Her", "ULTRAKILL: VIOLENCE");
                 musicDisplay.Call("AddMusic", (short)MusicLoader.GetMusicSlot("AkiraIEoRMusic/Music/WarWithoutReasonB2"), "War Without Reason (Type B-2)", "by Heaven Pierce Her", "ULTRAKILL: VIOLENCE");
                 musicDisplay.Call("AddMusic", (short)MusicLoader.GetMusicSlot("AkiraIEoRMusic/Music/WarWithoutReasonC"), "War Without Reason (Type C)", "by Heaven Pierce Her", "ULTRAKILL: VIOLENCE");
+
+                musicDisplay.Call("AddMusic", (short)MusicLoader.GetMusicSlot("AkiraIEoRMusic/Music/CityofTears"), "City of Tears", "by Christopher Larkin", "Hollow Knight OST");
             }
         }
     }

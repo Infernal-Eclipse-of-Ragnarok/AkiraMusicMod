@@ -18,13 +18,14 @@ Configs: {
 
 		Pillars: {
 			Label: Pillars
-			Tooltip: Replaces the Luanr Pillar music with Dark Fountain (Titan Spawn) by fluffyhairs & Toby Fox
+			Tooltip: Replaces the Lunar Pillar music with Dark Fountain (Titan Spawn) by fluffyhairs & Toby Fox
 		}
 
 		Headers: {
 			Biomes: Biome Music
 			Bosses: Boss & Event Music
 			Interludes: Interludes
+			Events: Events
 		}
 
 		CorruptionSurface: {
@@ -49,6 +50,11 @@ Configs: {
 				Plays Axion by Sakuzyo after beating Mutant for the first time
 				This does nothing if you don't have Fargo's Soul Mod enabled
 				'''
+		}
+
+		Mutant: {
+			Label: Mutant
+			Tooltip: Replaces one of Mutant's themes (depending on difficulty) with a Irondust rePrologue mashup.
 		}
 
 		SoulofEternityInterlude: {
@@ -118,6 +124,11 @@ Configs: {
 		SubspaceSerpent: {
 			Label: Subspace Serpent
 			Tooltip: Replaces the Subspace Serpent music with Isolation by NightHawk22
+		}
+
+		Rain: {
+			Label: Rain
+			Tooltip: Replaces the Rain music with City of Tears from Hollow Knight
 		}
 	}
 }

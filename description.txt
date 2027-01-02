@@ -9,6 +9,7 @@ The follwoing themes are replaced:
 	- Space (Floating - Sakuzyo)
 	- Town Day (Safe Haven - Yoko Shimomura)
 	- Town Night (Safe Haven - Orvynx ft. Yoko Shimomura)
+	- Rain (City of Tears - Christopher Larkin)
 	- Boss 1 (Instinct - Sakuzyo)
 	- Mech Bosses (War Without Reason - Heaven Pierce Her)
 	- Plantera (Neurotoxin - Sakuzyo)
@@ -17,6 +18,7 @@ The follwoing themes are replaced:
 	- Bereft Vassal [Infernum Mode] (Dead Kingdom's Champion - Techhy)
 	- Subspace Serpent [Secrets of the Shadows] (Isolation - NightHawk22)
 	- Moon Lord (GAURDIAN - RGredsky & Toby Fox)
+	- Mutant (rePrologue replaced with a Irondust rePrologue mashup)
 
 The following themes are added: 
 	- Infernal Eclipse of Ragnarok Menu (Teardrops of Dragonfire - Peter Fung)
